@@ -54,14 +54,14 @@ Our **new worker app** is built just for job seekers.
 <div align="center">
 
 [![Worker Web App](https://img.shields.io/badge/Web_App-worker.giggle.hu-orange?style=for-the-badge&logo=google-chrome)](https://worker.giggle.hu)
-[![App Store](https://img.shields.io/badge/App_Store-Download-black?style=for-the-badge&logo=apple)](WORKER_APP_STORE_URL)
-[![Google Play](https://img.shields.io/badge/Google_Play-Download-green?style=for-the-badge&logo=google-play)](WORKER_GOOGLE_PLAY_URL)
+[![App Store](https://img.shields.io/badge/App_Store-Download-black?style=for-the-badge&logo=apple)](https://apps.apple.com/hu/app/giggle-flexible-work/id6808258225)
+[![Google Play](https://img.shields.io/badge/Google_Play-Download-green?style=for-the-badge&logo=google-play)](https://play.google.com/store/apps/details?id=worker.giggle.app)
 
 | Platform | Link |
 |----------|------|
 | **Web App** | [worker.giggle.hu](https://worker.giggle.hu) |
-| **Apple App Store** | [Download for iOS](WORKER_APP_STORE_URL) |
-| **Google Play Store** | [Download for Android](WORKER_GOOGLE_PLAY_URL) |
+| **Apple App Store** | [Download for iOS](https://apps.apple.com/hu/app/giggle-flexible-work/id6808258225) |
+| **Google Play Store** | [Download for Android](https://play.google.com/store/apps/details?id=worker.giggle.app) |
 
 </div>
 
@@ -88,7 +88,7 @@ Businesses keep using the **Giggle business app**.
 ## Links
 
 - **Website:** [giggle.hu](https://giggle.hu)
-- **Workers:** [worker.giggle.hu](https://worker.giggle.hu) · [App Store](WORKER_APP_STORE_URL) · [Google Play](WORKER_GOOGLE_PLAY_URL)
+- **Workers:** [worker.giggle.hu](https://worker.giggle.hu) · [App Store](https://apps.apple.com/hu/app/giggle-flexible-work/id6808258225) · [Google Play](https://play.google.com/store/apps/details?id=worker.giggle.app)
 - **Businesses:** [app.giggle.hu](https://app.giggle.hu) · [App Store](https://apps.apple.com/hu/app/giggle-flexible-work/id6468422781) · [Google Play](https://play.google.com/store/apps/details?id=com.giggleapp.giggleapp)
 
 ---
